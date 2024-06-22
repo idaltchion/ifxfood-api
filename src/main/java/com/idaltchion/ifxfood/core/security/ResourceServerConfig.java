@@ -26,13 +26,13 @@ public class ResourceServerConfig extends WebSecurityConfigurerAdapter {
 				.oauth2ResourceServer().jwt();
 	}
 	
-	@Bean
-	public JwtDecoder jwtDecoder() {
-		/* The secret length must be at least 256 bits */
-		var key = "12345678901234567890123456789012";
-		var secretKey = new SecretKeySpec(key.getBytes(), "HmacSHA256");
-		
-		return NimbusJwtDecoder.withSecretKey(secretKey).build();
-	}
+//	@Bean
+//	public JwtDecoder jwtDecoder() {
+//		/* The secret length must be at least 256 bits */
+//		var key = "12345678901234567890123456789012";
+//		var secretKey = new SecretKeySpec(key.getBytes(), "HmacSHA256");
+//		
+//		return NimbusJwtDecoder.withSecretKey(secretKey).build();
+//	}
 	
 }
